@@ -1,0 +1,1 @@
+This file structure is a mock example of what it is like for a ground array station to send and receive packets in interim transmission. With the structure network backend in python, and rust for the main module itself.
