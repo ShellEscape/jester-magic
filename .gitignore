@@ -1,0 +1,17 @@
+# Rust build output
+spacecraft/target/
+target/
+
+# Python environments, cache, and logs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.csv
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!/.vscode/extensions.json
